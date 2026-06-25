@@ -4,22 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Delish Restaurant</title>
+
+<!-- ✅ LINKED CSS -->
 <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
 <header>
 <nav class="navbar">
 <h1 class="logo">Delish</h1>
+
 <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
 <ul id="nav-links">
-<li><a href="#">Home</a></li>
+<li><a href="index.html">Home</a></li>
 <li><a href="menu.html">Menu</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 </nav>
 </header>
 
+<!-- HERO -->
 <section class="hero">
 <div class="overlay"></div>
 <div class="hero-content">
@@ -29,36 +35,41 @@
 </div>
 </section>
 
-<section class="about">
+<!-- ABOUT -->
+<section>
 <h2>About Us</h2>
 <p>We create unforgettable meals using fresh ingredients and expert chefs.</p>
 </section>
 
+<!-- FEATURES -->
 <section class="features">
 <div class="feature">🍽️ Premium Food</div>
 <div class="feature">🚚 Fast Delivery</div>
 <div class="feature">⭐ Top Rated</div>
 </section>
 
-<section class="testimonials">
-<h2>Reviews</h2>
-<div class="testimonial">“Best restaurant experience ever!”</div>
-<div class="testimonial">“Delicious meals and quick service!”</div>
-</section>
-
+<!-- CONTACT -->
 <section id="contact" class="contact">
-<h2>Reserve a Table</h2>
+<h2>Book a Table</h2>
+
 <form>
 <input type="text" placeholder="Your Name" required>
 <input type="email" placeholder="Your Email" required>
-<input type="date">
-<textarea placeholder="Your Message"></textarea>
-<button class="btn">Book Now</button>
+<textarea placeholder="Message"></textarea>
+<button class="btn">Submit</button>
 </form>
+
+<!-- ✅ WORKING GOOGLE MAP -->
+<iframe src="https://maps.google.com/maps?q=accra&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
 </section>
 
 <footer>
 <p>© 2026 Delish Restaurant</p>
 </footer>
 
+<!-- ✅ LINKED JS -->
 <script src="script.js"></script>
+
+</body>
+</html>
