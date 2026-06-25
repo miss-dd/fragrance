@@ -1,0 +1,10 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+body{background:#f9f9f9}
+.navbar{
+ display:flex;justify-content:space-between;align-items:center;
+ background:#111;color:#fff;padding:1rem;
+}
+
+.navbar ul{display:flex;list-style:none}
+.navbar li{margin-left:20px}
+.navbar a{color:white;text-decoration:none}
