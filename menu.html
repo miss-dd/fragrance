@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+<h1 class="logo">Delish</h1>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+<ul id="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+</ul>
+</nav>
+</header>
+
+<h2 class="page-title">Our Menu</h2>
+
+<section class="menu grid">
+<div class="menu-card">
+<img src="images/food1.jpg">
+<h3>Grilled Chicken</h3>
+<p>$12</p>
+<button onclick="addToCart('Grilled Chicken')">Add</button>
+</div>
+
+<div class="menu-card">
+<img src="images/food2.jpg">
+<h3>Beef Burger</h3>
+<p>$10</p>
+<button onclick="addToCart('Beef Burger')">Add</button>
+</div>
+
+<div class="menu-card">
+<img src="images/food3.jpg">
+<h3>Pasta Alfredo</h3>
+<p>$11</p>
+<button onclick="addToCart('Pasta')">Add</button>
+</div>
+</section>
+
+<div class="cart" id="cart">Cart is empty</div>
+
+<script src="script.js"></script>
+</body>
